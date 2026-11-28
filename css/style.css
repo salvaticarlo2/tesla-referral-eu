@@ -935,3 +935,16 @@ footer .footer-nav a:hover { color: var(--accent); }
 .tb-hero-page { padding-top: 52px; }
 .tb-hero-page h1 { font-size: 38px; }
 @media (max-width: 720px) { .tb-hero-page h1 { font-size: 30px; } }
+
+/* Referral notify form — added 2026-11-28 */
+.notify { border-top: 1px solid var(--hair); padding: 34px 0 10px; }
+.notify h2 { font-size: 20px; font-weight: 650; letter-spacing: -0.02em; margin-bottom: 6px; }
+.notify > .container > p { font-size: 14px; color: var(--sec); line-height: 1.6; margin-bottom: 16px; }
+.notify-form { display: flex; flex-wrap: wrap; gap: 8px; align-items: stretch; }
+.notify-form input[type="email"] { flex: 1 1 240px; min-width: 0; padding: 12px 13px; font-family: var(--font); font-size: 14.5px; color: var(--ink); background: var(--white); border: 1px solid var(--hair); border-radius: 3px; }
+.notify-form input[type="email"]:focus { outline: none; border-color: var(--accent); }
+.notify-form button { background: var(--ink); color: #fff; padding: 12px 24px; font-family: var(--mono); font-size: 11px; font-weight: 600; letter-spacing: 0.08em; text-transform: uppercase; border: none; border-radius: 3px; cursor: pointer; }
+.notify-form button:hover { background: var(--accent); }
+.notify-note { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.04em; color: var(--ter); margin-top: 12px; }
+.notify-note a { color: var(--sec); }
+.notify-hp { position: absolute; left: -9999px; }
