@@ -948,3 +948,7 @@ footer .footer-nav a:hover { color: var(--accent); }
 .notify-note { font-family: var(--mono); font-size: 10.5px; letter-spacing: 0.04em; color: var(--ter); margin-top: 12px; }
 .notify-note a { color: var(--sec); }
 .notify-hp { position: absolute; left: -9999px; }
+
+/* Wide data tables scroll inside their own box on narrow screens */
+.table-scroll { overflow-x: auto; -webkit-overflow-scrolling: touch; }
+.table-scroll table { min-width: 620px; }

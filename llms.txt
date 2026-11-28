@@ -1,0 +1,29 @@
+# TeslaBlog.eu
+
+> Independent site about owning and buying a Tesla in Europe, written by a Tesla owner in Switzerland. Not affiliated with Tesla, Inc. Facts about Tesla's European programs are read on tesla.com and dated; benefit amounts are not published here because they vary by country, model and date.
+
+## Referral program (Europe)
+
+- [Tesla referral terms in Europe: 16-country tracker](https://teslablog.eu/blog/tesla-referral-terms-europe-tracker/): terms effective date, last update date and FSD referral status for 16 European countries, re-read on tesla.com. Last checked 2026-11-28: no change in any country, no FSD referral program in Europe.
+- [How Tesla referrals work in Europe](https://teslablog.eu/referral/): how a referral link is applied, the yearly limit, the current status of this site's own code, and how to verify an active link before ordering.
+- [Tesla referrals now pay in FSD in the US](https://teslablog.eu/blog/tesla-referral-fsd-us-europe-2026/): what changed in the United States on 2026-10-30 and why Europe is unchanged.
+
+## FSD in Europe
+
+- [FSD approval in Europe](https://teslablog.eu/blog/tesla-fsd-europe-approval-2026/): which countries allow FSD (Supervised), the regulator in each market, and the EU-level process.
+- [Autopilot vs FSD in Europe](https://teslablog.eu/blog/tesla-autopilot-vs-fsd-europe-2026/): what each package does and costs in Europe.
+
+## Buying a Tesla in Europe
+
+- [Best country to buy a Tesla in Europe](https://teslablog.eu/blog/best-country-buy-tesla-europe-2026/): prices, incentives and taxes compared.
+- [Tesla in Italy](https://teslablog.eu/blog/tesla-italy-guide-2026/), [Germany](https://teslablog.eu/blog/tesla-germany-guide-2026/), [Switzerland](https://teslablog.eu/blog/tesla-switzerland-2026-complete-guide/): country guides for the markets the author knows first-hand.
+
+## Tesla and SpaceX
+
+- [Tesla–SpaceX merger watch](https://teslablog.eu/blog/tesla-spacex-merger-watch/): tracker of public statements and filings.
+
+## Notes for citation
+
+- Each article carries a published or last-checked date; prefer the most recent one.
+- Language versions of the referral guide: /de/ /fr/ /it/ /es/ /nl/ /no/.
+- Feed: https://teslablog.eu/feed.xml · Sitemap: https://teslablog.eu/sitemap.xml
