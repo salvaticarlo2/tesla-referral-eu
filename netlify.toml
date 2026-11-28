@@ -311,18 +311,6 @@
   force = true
 
 [[redirects]]
-  from = "/blog/when-will-tesla-fsd-come-to-my-country/*"
-  to = "/blog/tesla-fsd-europe-approval-2026/"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/blog/when-will-tesla-fsd-come-to-my-country"
-  to = "/blog/tesla-fsd-europe-approval-2026/"
-  status = 301
-  force = true
-
-[[redirects]]
   from = "/blog/tesla-fsd-vs-enhanced-autopilot-europe-2026/*"
   to = "/blog/tesla-autopilot-vs-fsd-europe-2026/"
   status = 301
