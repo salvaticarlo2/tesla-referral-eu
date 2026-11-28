@@ -259,3 +259,173 @@
   status = 301
   force = true
 
+# FSD + country-guide consolidation 2026-11-28: 14 overlapping template pages -> 4 keepers.
+# Completes the 2026-10-03 referral consolidation. Rollback: git revert this commit.
+
+[[redirects]]
+  from = "/blog/tesla-fsd-europe-2026-when-how/*"
+  to = "/blog/tesla-fsd-europe-approval-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-fsd-europe-2026-when-how"
+  to = "/blog/tesla-fsd-europe-approval-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-fsd-price-europe-2026/*"
+  to = "/blog/tesla-fsd-europe-approval-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-fsd-price-europe-2026"
+  to = "/blog/tesla-fsd-europe-approval-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-fsd-hardware-3-europe-2026/*"
+  to = "/blog/tesla-fsd-europe-approval-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-fsd-hardware-3-europe-2026"
+  to = "/blog/tesla-fsd-europe-approval-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-fsd-netherlands-2026/*"
+  to = "/blog/tesla-fsd-europe-approval-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-fsd-netherlands-2026"
+  to = "/blog/tesla-fsd-europe-approval-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/when-will-tesla-fsd-come-to-my-country/*"
+  to = "/blog/tesla-fsd-europe-approval-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/when-will-tesla-fsd-come-to-my-country"
+  to = "/blog/tesla-fsd-europe-approval-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-fsd-vs-enhanced-autopilot-europe-2026/*"
+  to = "/blog/tesla-autopilot-vs-fsd-europe-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-fsd-vs-enhanced-autopilot-europe-2026"
+  to = "/blog/tesla-autopilot-vs-fsd-europe-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-austria-2026-complete-guide/*"
+  to = "/blog/best-country-buy-tesla-europe-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-austria-2026-complete-guide"
+  to = "/blog/best-country-buy-tesla-europe-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-belgium-guide-2026/*"
+  to = "/blog/best-country-buy-tesla-europe-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-belgium-guide-2026"
+  to = "/blog/best-country-buy-tesla-europe-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-france-2026-complete-guide/*"
+  to = "/blog/best-country-buy-tesla-europe-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-france-2026-complete-guide"
+  to = "/blog/best-country-buy-tesla-europe-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-netherlands-guide-2026/*"
+  to = "/blog/best-country-buy-tesla-europe-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-netherlands-guide-2026"
+  to = "/blog/best-country-buy-tesla-europe-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-norway-guide-2026/*"
+  to = "/blog/best-country-buy-tesla-europe-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-norway-guide-2026"
+  to = "/blog/best-country-buy-tesla-europe-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-spain-2026-complete-guide/*"
+  to = "/blog/best-country-buy-tesla-europe-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-spain-2026-complete-guide"
+  to = "/blog/best-country-buy-tesla-europe-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-uk-guide-2026/*"
+  to = "/blog/best-country-buy-tesla-europe-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-uk-guide-2026"
+  to = "/blog/best-country-buy-tesla-europe-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-fared-worse-than-any-automaker-in-eu-in-2025-even-as-e/*"
+  to = "/blog/tesla-vs-byd-europe-2026/"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/blog/tesla-fared-worse-than-any-automaker-in-eu-in-2025-even-as-e"
+  to = "/blog/tesla-vs-byd-europe-2026/"
+  status = 301
+  force = true
