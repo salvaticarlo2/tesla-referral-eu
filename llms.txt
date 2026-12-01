@@ -4,7 +4,7 @@
 
 ## Referral program (Europe)
 
-- [Tesla referral terms in Europe: 16-country tracker](https://teslablog.eu/blog/tesla-referral-terms-europe-tracker/): terms effective date, last update date and FSD referral status for 16 European countries, re-read on tesla.com. Last checked 2026-11-28: no change in any European country, no FSD referral program in Europe. Outside Europe, vehicle referral rewards ended in the United States (2026-10-30), Canada and Mexico (both 2026-11-12); Australia and New Zealand unchanged.
+- [Tesla referral terms in Europe: 16-country tracker](https://teslablog.eu/blog/tesla-referral-terms-europe-tracker/): terms effective date, last update date and FSD referral status for 16 European countries, re-read on tesla.com. Last checked 2026-12-01: no change in any European country, no FSD referral program in Europe. Outside Europe, vehicle referral rewards ended in the United States (2026-10-30), Canada and Mexico (both 2026-11-12); Australia and New Zealand unchanged.
 - [How Tesla referrals work in Europe](https://teslablog.eu/referral/): how a referral link is applied, the yearly limit, the current status of this site's own code, and how to verify an active link before ordering.
 - [Tesla referrals now pay in FSD in the US](https://teslablog.eu/blog/tesla-referral-fsd-us-europe-2026/): what changed in the United States on 2026-10-30 and why Europe is unchanged.
 
