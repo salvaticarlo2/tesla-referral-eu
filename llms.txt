@@ -10,7 +10,7 @@
 
 ## FSD in Europe
 
-- [Tesla in Europe, December 2026](https://teslablog.eu/blog/tesla-europe-2026-12/): the December 15 EU vote on Assisted Driving as announced by Tesla, November registrations by country, Norway VAT from January 2027, German delivery estimates. Checked 2026-12-15.
+- [Tesla in Europe, December 2026](https://teslablog.eu/blog/tesla-europe-2026-12/): the December 15 EU vote approving Assisted Driving (rollout waits for the Commission to publish the approval), November registrations by country, Norway VAT from January 2027, German delivery estimates. Checked 2026-12-15.
 - [When will FSD come to my country](https://teslablog.eu/blog/when-will-tesla-fsd-come-to-my-country/): status by country, updated 2026-12-15.
 - [FSD approval in Europe](https://teslablog.eu/blog/tesla-fsd-europe-approval-2026/): which countries allow FSD (Supervised), the regulator in each market, and the EU-level process.
 - [Autopilot vs FSD in Europe](https://teslablog.eu/blog/tesla-autopilot-vs-fsd-europe-2026/): what each package does and costs in Europe.
